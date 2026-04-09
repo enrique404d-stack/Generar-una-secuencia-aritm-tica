@@ -1,0 +1,42 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package generar.una.secuencia.aritmetica;
+
+import java.util.Scanner;
+
+/**
+ *
+ * @author enriq
+ */
+public class GenerarUnaSecuenciaAritmetica {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Primer número: ");
+        int actual = sc.nextInt();
+        System.out.print("Diferencia: ");
+        int dif = sc.nextInt();
+        System.out.print("Límite máximo: ");
+        int max = sc.nextInt();
+
+        if (actual <= max) {
+            do {
+                System.out.print(actual + " ");
+                actual += dif;
+            } while (actual <= max);
+        } else {
+            System.out.println("El inicio es mayor que el máximo.");
+        }
+    }
+}
+run:
+Primer numero: 3
+Diferencia: 21
+Limite maximo: 30
+3 24 BUILD SUCCESSFUL (total time: 11 seconds)
+   
